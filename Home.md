@@ -3,5 +3,7 @@ Welcome to the project-intake wiki!
 ```mermaid
 flowchart LR;
 A((start intake))-->B["Intake form (you are here)"]
-B-->C{Evaluate for complexity}
+B-->C{Is Complex?}
+C-- Yes -->D[Human Assistance]
+C-- No -->E[Automated Deployment]
 ```
