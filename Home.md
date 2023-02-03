@@ -5,6 +5,6 @@ flowchart LR;
 A((start intake))-->B["Intake form (you are here)"]
 B-->C[Technical Intake Form]
 C-->D{Is Complex?}
-D-- Yes -->D[Human Assistance]
-D-- No -->E[Automated Deployment]
+D-- Yes -->E[Human Assistance]
+D-- No -->F[Automated Deployment]
 ```
