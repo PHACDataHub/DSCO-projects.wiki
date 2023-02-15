@@ -9,7 +9,7 @@ graph TD;
 A[MILESTONE] --> B[EPIC]
 B --> C[FEATURE]
 C --> D[USER STORY]
-C --> D[TASK]
+D --> E[TASK]
 E[High level goal] --> F[Product]
 F --> G[Function of Product]
 G --> H[Unit of work]
