@@ -1,4 +1,4 @@
-# This is an example of the GitHub issue form filled out for a technical idea
+# This is an example of the GitHub issue form filled out for a business idea
 
 First, it might be a good idea to read over the following HOWTO document: https://github.com/PHACDataHub/project-intake/wiki/%F0%9F%93%9D-Filling-out-the-Issue-form-template-for-an-Epic-Product
 
@@ -7,9 +7,9 @@ First, it might be a good idea to read over the following HOWTO document: https:
 Lets start thinking about a certain milestone we're brainstorming around. My personal interests are around software development, web applications, cloud, and machine learning / AI so I think I'll take a look at the fictional _**M99 - Create a real-time Dashboard web application that provides AI computed metrics about the health of Canadians by Q4 2024**_ milestone.
 
 ### Exploring what is out there, what a possible outcome could be, and/or what we could do to advance this milestone 👀
-I think _one of the many_ good outcomes or **products** of this milestone could be a modern web application that meets accessibility requirements that connect to a PostgreSQL/GraphQL API back-end. This should be the EPIC or Product.
+I think _one of the many_ good outcomes or **products** of this milestone could be a data governance document that details all the metrics that Canadians and epidemiologists would deem valuable. This should be the EPIC or Product.
 
-> _NOTE: some other examples could be "A machine learning model to give the desired outcomes", or even "A real-time data pipeline to handle the flow of data". These are all outcomes or products of the milestone that could help advance it's completion._
+> _NOTE: some other examples could be "A framework document about onboarding other datasets within the environment", or even "An engagement with outside teams to aggregate the needs of others". These are all outcomes or products of the milestone that could help advance it's completion._
 
 ## Now that we have a general idea, lets fill out the form to tell others of our brilliant idea ❗
 ### How do I find and get general information about the form?
@@ -18,9 +18,9 @@ See the following link: https://github.com/PHACDataHub/project-intake/wiki/%F0%9
 ## Lets fill this out together 👥
 
 ### Title
-I think a catchy title would be something like: _A modern and compliant web app to display the AI generated data_
+I think a catchy title would be something like: _Data governance document that details all the metrics that Canadians and epidemiologists would deem valuable_
 
-![image](https://user-images.githubusercontent.com/39421227/219132423-3adf2b7f-1edd-49aa-bd5e-f07382574af4.png)
+![image](https://user-images.githubusercontent.com/39421227/219136679-c3735484-3c31-4fea-ad20-77c06937e51d.png)
 
 
 ### Suggester Name
@@ -30,8 +30,9 @@ _Ben Butmir_
 
 ### Milestone
 We've discussed this above and have chosen the _**M99 - Create a real-time Dashboard web application that provides AI computed metrics about the health of Canadians by Q4 2024**_ milestone.
+> _NOTE: This is a fictional milestone, so I will just select "M1 - Establish a governance Secretariat" in this example below._
 
-![image](https://user-images.githubusercontent.com/39421227/219132611-877d05fb-0030-41da-8b74-525b708074a0.png)
+![image](https://user-images.githubusercontent.com/39421227/219136764-f7f2238e-6f72-418f-a02c-1c6f69445d3b.png)
 
 
 ### Problem Statement
