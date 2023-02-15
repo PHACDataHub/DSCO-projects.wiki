@@ -18,7 +18,7 @@ I --> J[Smaller tangible task]
 
 * **Milestone** = High level goal the team wants to achieve, generally within a certain timeline.
 * **Epic** = A product that is the outcome of a milestone or something to help advance the milestone.
-* **Feature** = One of the many key functions that the product aims to do.
+* **Feature** = One of the many key features/things that the product needs to be complete.
 * **User Story** = The general work item that people will take on that would ideally take a single 'sprint' to complete (~2 weeks).
 * **Task** = A more granular breakdown of the User Story where the work can be completed in 1-2 days.
 
@@ -56,7 +56,7 @@ In one sentence/line, what do you think the outcome of completing the product sh
 We'd just like to hear more about your thoughts and what might go into this product/epic.
 
 ### Feature List
-_This is likely the most important section of the form._ This is your opportunity to think about the product/epic and some smaller deliverables that are needed to complete the product/epic. Generally a good way to think about this is what features/functions are needed for the product to be considered 'complete'. It is better to provide a few more items and distill down than provide only one or two.
+_This is likely the most important section of the form._ This is your opportunity to think about the product/epic and some smaller deliverables that are needed to complete the product/epic. Generally a good way to think about this is what features are needed for the product to be considered 'complete'. It is better to provide a few more items and distill down than provide only one or two.
 
 ### Dependencies
 Does this product/epic require something else to be completed first before we can start the work on this? You can provide a GitHub URL link to the issue that this is dependent on. This can also be a milestone as well. 
