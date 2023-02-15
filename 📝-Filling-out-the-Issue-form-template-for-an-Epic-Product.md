@@ -61,9 +61,9 @@ _This is likely the most important section of the form._ This is your opportunit
 ### Dependencies
 Does this product/epic require something else to be completed first before we can start the work on this? You can provide a GitHub URL link to the issue that this is dependent on. This can also be a milestone as well. 
 
-You'll find a list of the **current issues** here: https://github.com/PHACDataHub/project-intake/issues
+You'll find a list of the _**current issues**_ here: https://github.com/PHACDataHub/project-intake/issues
 
-You'll find a list of the **milestones** here: https://github.com/PHACDataHub/private-issue-tracker/milestones
+You'll find a list of the _**milestones**_ here: https://github.com/PHACDataHub/private-issue-tracker/milestones
 
 ## Q5: Can I see some examples?
 If you'd like a TECHNICAL example of the Form, check out this page: 
