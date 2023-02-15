@@ -4,6 +4,7 @@
 A GitHub issue is a 'work item' that GitHub uses to track work that is being done. It is the main and almost only one to know but can configured/modified in various ways to operate on a higher level than the working level but also lower if needed.
 
 ## Q2: How does this all fit together and what does an EPIC/Product mean(subject to change)?
+```mermaid
 graph TD;
 A[MILESTONE] --> B[EPIC]
 B --> C[FEATURE]
@@ -13,6 +14,7 @@ E[High level goal] --> F[Product]
 F --> G[Function of Product]
 G --> H[Unit of work]
 H --> I[Smaller tangible task]
+```
 
 Milestone = High level goal the team wants to achieve, generally within a certain timeline.
 Epic = A product that is the outcome of a milestone or something to help advance the milestone.
