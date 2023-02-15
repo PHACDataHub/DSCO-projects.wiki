@@ -30,6 +30,7 @@ _Ben Butmir_
 
 ### Milestone
 We've discussed this above and have chosen the _**M99 - Create a real-time Dashboard web application that provides AI computed metrics about the health of Canadians by Q4 2024**_ milestone.
+> _NOTE: This is a fictional milestone, so I will just select "M8 - Deploy PBMM-ready Cloud Infrastructure for Public Health Intelligence (CIPHI)" in this example below._
 
 ![image](https://user-images.githubusercontent.com/39421227/219132611-877d05fb-0030-41da-8b74-525b708074a0.png)
 
