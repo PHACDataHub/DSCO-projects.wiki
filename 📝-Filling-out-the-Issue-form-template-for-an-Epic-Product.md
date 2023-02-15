@@ -3,7 +3,24 @@
 ## Q1: What is a GitHub issue?
 A GitHub issue is a 'work item' that GitHub uses to track work that is being done. It is the main and almost only one to know but can configured/modified in various ways to operate on a higher level than the working level but also lower if needed.
 
-## Q2: How do I create a GitHub issue for an Epic/Product?
+## Q2: How does this all fit together and what does an EPIC/Product mean(subject to change)?
+graph TD;
+A[MILESTONE] --> B[EPIC]
+B --> C[FEATURE]
+C --> D[USER STORY]
+C --> D[TASK]
+E[High level goal] --> F[Product]
+F --> G[Function of Product]
+G --> H[Unit of work]
+H --> I[Smaller tangible task]
+
+Milestone = High level goal the team wants to achieve, generally within a certain timeline.
+Epic = A product that is the outcome of a milestone or something to help advance the milestone.
+Feature = One of the many key functions that the product aims to do.
+User Story = The general work item that people will take on that would ideally take a single 'sprint' to complete (~2 weeks).
+Task = A more granular breakdown of the User Story where the work can be completed in 1-2 days.
+
+## Q3: How do I create a GitHub issue for an Epic/Product?
 ### Step 1
 Navigate to: https://github.com/PHACDataHub/project-intake/issues
 ### Step 2
@@ -17,7 +34,7 @@ Navigate to: https://github.com/PHACDataHub/project-intake/issues
 ### Step 6
 You're done! Get bacon 🥓
 
-## Q3: What kind of information are we looking for?
+## Q4: What kind of information are we looking for, what do the fields mean?
 ### Title
 We're looking to get a quick title of the Product/Epic that you're suggesting or think we need to advance or will be an outcome of completing a specific milestone.
 ### Suggester Name
@@ -43,11 +60,12 @@ _This is likely the most important section of the form._ This is your opportunit
 Does this product/epic require something else to be completed first before we can start the work on this? You can provide a GitHub URL link to the issue that this is dependent on. This can also be a milestone as well. 
 
 You'll find a list of current issues here: https://github.com/PHACDataHub/project-intake/issues
+
 You'll find a list of the milestones here: https://github.com/PHACDataHub/private-issue-tracker/milestones
 
-### Examples
+### Q5: Can I see some examples?
 If you'd like a TECHNICAL example of the Form, check out this page: 
 If you'd like a BUSINESS example of the form, check out this page:
 
-### Additional information
+### Q6: What additional information might help?
 If you'd like to see the Labels that we currently have (which follow the Google Cloud Adoption Framework) you can see them all at the following link: https://github.com/PHACDataHub/project-intake/labelsa
