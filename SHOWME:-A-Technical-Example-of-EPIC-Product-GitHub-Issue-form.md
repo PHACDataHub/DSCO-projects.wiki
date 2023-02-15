@@ -1,4 +1,4 @@
-# SHOWME: An example of the GitHub issue form filled out for a technical idea
+# This is an example of the GitHub issue form filled out for a technical idea
 
 First, it might be a good idea to read over the following HOWTO document: https://github.com/PHACDataHub/project-intake/wiki/%F0%9F%93%9D-Filling-out-the-Issue-form-template-for-an-Epic-Product
 
