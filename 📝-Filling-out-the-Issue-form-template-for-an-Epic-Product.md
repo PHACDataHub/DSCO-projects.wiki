@@ -65,9 +65,9 @@ You'll find a list of current issues here: https://github.com/PHACDataHub/projec
 
 You'll find a list of the milestones here: https://github.com/PHACDataHub/private-issue-tracker/milestones
 
-### Q5: Can I see some examples?
+## Q5: Can I see some examples?
 If you'd like a TECHNICAL example of the Form, check out this page: 
 If you'd like a BUSINESS example of the form, check out this page:
 
-### Q6: What additional information might help?
+## Q6: What additional information might help?
 If you'd like to see the Labels that we currently have (which follow the Google Cloud Adoption Framework) you can see them all at the following link: https://github.com/PHACDataHub/project-intake/labelsa
