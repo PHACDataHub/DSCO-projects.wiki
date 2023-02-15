@@ -10,17 +10,17 @@ A[MILESTONE] --> B[EPIC]
 B --> C[FEATURE]
 C --> D[USER STORY]
 D --> E[TASK]
-E[High level goal] --> F[Product]
-F --> G[Function of Product]
-G --> H[Unit of work]
-H --> I[Smaller tangible task]
+F[High level goal] --> G[Product]
+G --> H[Function of Product]
+H --> I[Unit of work]
+I --> J[Smaller tangible task]
 ```
 
-Milestone = High level goal the team wants to achieve, generally within a certain timeline.
-Epic = A product that is the outcome of a milestone or something to help advance the milestone.
-Feature = One of the many key functions that the product aims to do.
-User Story = The general work item that people will take on that would ideally take a single 'sprint' to complete (~2 weeks).
-Task = A more granular breakdown of the User Story where the work can be completed in 1-2 days.
+* **Milestone** = High level goal the team wants to achieve, generally within a certain timeline.
+* **Epic** = A product that is the outcome of a milestone or something to help advance the milestone.
+* **Feature** = One of the many key functions that the product aims to do.
+* **User Story** = The general work item that people will take on that would ideally take a single 'sprint' to complete (~2 weeks).
+* **Task** = A more granular breakdown of the User Story where the work can be completed in 1-2 days.
 
 ## Q3: How do I create a GitHub issue for an Epic/Product?
 ### Step 1
