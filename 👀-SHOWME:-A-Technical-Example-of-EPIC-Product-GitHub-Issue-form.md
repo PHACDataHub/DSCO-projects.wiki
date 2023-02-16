@@ -1,24 +1,22 @@
 # This is an example of the GitHub issue form filled out for a technical idea
 
-First, it might be a good idea to read over the following HOWTO document: https://github.com/PHACDataHub/project-intake/wiki/%F0%9F%93%9D-HOWTO:-Fill-out-the-Issue-form-template-for-an-Epic-Product
-
 ## Where to start ❓
 ### Picking a milestone
-Lets start thinking about a certain milestone we're brainstorming around. My personal interests are around software development, web applications, cloud, and machine learning / AI so I think I'll take a look at the fictional _**M99 - Create a real-time Dashboard web application that provides AI computed metrics about the health of Canadians by Q4 2024**_ milestone.
+Let's start thinking about a certain milestone we're brainstorming around. My personal interests are around software development, web applications, cloud, and machine learning / AI so I think I'll take a look at the fictional _**M99 - Create a real-time Dashboard web application that provides AI computed metrics about the health of Canadians by Q4 2024**_ milestone.
 
 ### Exploring what is out there, what a possible outcome could be, and/or what we could do to advance this milestone 👀
 I think _one of the many_ good outcomes or **products** of this milestone could be a modern web application that meets accessibility requirements that connect to a PostgreSQL/GraphQL API back-end. This should be the EPIC or Product.
 
-> _NOTE: some other examples could be "A machine learning model to give the desired outcomes", or even "A real-time data pipeline to handle the flow of data". These are all outcomes or products of the milestone that could help advance it's completion._
+> _NOTE: some other examples could be "A machine learning model to give the desired outcomes", or even "A real-time data pipeline to handle the flow of data". These are all outcomes or products of the milestone that could help advance its completion._
 
-## Now that we have a general idea, lets fill out the form to tell others of our brilliant idea ❗
+## Now that we have a general idea, let's fill out the form to tell others about our brilliant idea ❗
 ### How do I find and get general information about the form?
-See the following link: https://github.com/PHACDataHub/project-intake/wiki/%F0%9F%93%9D-Filling-out-the-Issue-form-template-for-an-Epic-Product
+See the following link: [HOWTO: Fill out the form](https://github.com/PHACDataHub/project-intake/wiki/%F0%9F%93%9D-HOWTO:-Fill-out-the-Issue-form-template-for-an-Epic-Product)
 
-## Lets fill this out together 👥
+## Let's fill this out together 👥
 
 ### Title
-I think a catchy title would be something like: _A modern and compliant web app to display the AI generated data_
+I think a catchy title would be something like _A modern and compliant web app to display the AI computed data_
 
 ![image](https://user-images.githubusercontent.com/39421227/219132423-3adf2b7f-1edd-49aa-bd5e-f07382574af4.png)
 
@@ -36,7 +34,7 @@ We've discussed this above and have chosen the _**M99 - Create a real-time Dashb
 
 
 ### Problem Statement
-What would be the issue we're trying to solve in a single sentence? Maybe something like: _We currently don't have any modern web application that displays AI generated metrics within a PBMM environment._
+What would be the issue we're trying to solve in a single sentence? Maybe something like _We currently do not have any modern web application that displays AI computed metrics within a PBMM environment._
 
 ![image](https://user-images.githubusercontent.com/39421227/219132654-7da6019f-799b-4c49-bef6-9b79caa24810.png)
 
@@ -48,16 +46,16 @@ If we were to describe what the desired outcome was, how would we frame this? Is
 
 
 ### Detailed description
-This can be as long as you'd like and with as much information as you'd like! The more the merrier! For me, I want to include some information here about some technologies I am thinking of which could be cool to include.
-Lets write something like: _An accessibility friendly and modern front-end like Chakra/React. We could use something like Docker to containerize the application and lean more towards to the microservices framework and Kubernetes. We can look into Django into the main controller since it's currently being used within PHAC and is **somewhat** modern. I think it would be good to have something like a PostgreSQL back-end and pgAdmin interface which is fed through an Apollo GraphQL API to the front-end._
+This can be as long as you'd like and with as much information as you'd like! The more the merrier! I want to include some information here about some technologies I am thinking of which could be cool to have.
+Let's write something like _An accessibility-friendly and modern front-end like Chakra/React. We could use something like Docker to containerize the application and lean more towards to the microservices framework and Kubernetes. We can look into Django as the main controller since it's currently being used within PHAC and is **somewhat** modern. I think it would be good to have something like a PostgreSQL back-end and pgAdmin interface which is fed through an Apollo GraphQL API to the front end._
 
 ![image](https://user-images.githubusercontent.com/39421227/219132741-f0465382-516e-4d5b-a994-8ae9bce9432e.png)
 
 
 ### Feature List
-Now that we've got the general idea of what FEATURES the EPIC will need to be 'complete'. This is a good chance to start breaking down the product/epic into it's smaller components. Lets take a look at our detailed description and start from there.
-- A modern and accessibility compliant front-end such as Chakra and React
-- A PostGreSQL database
+Now that we've got the general idea of what FEATURES the EPIC will need to be 'complete'. This is a good chance to start breaking down the product/epic into its smaller components. Let's take a look at our detailed description and start from there.
+- A modern and accessibility-compliant front-end such as Chakra and React
+- A PostgreSQL database
 - An Apollo GraphQL API
 - Django controller to connect all the pieces
 - Docker to containerize the application
@@ -70,7 +68,7 @@ Now that we've got the general idea of what FEATURES the EPIC will need to be 'c
 
 > As a User, I want to be able to log in and out of the application, so that I can control my own access.
 
-> As a User, I want to be able to see a home page with some basic metrics displayed in a graph, so that I can see the important information right away.
+> As a User, I want to see a home page with some basic metrics displayed in a graph, so that I can see the important information right away.
 
 > As a User, I want to be able to navigate properly using the 'Tab' key, so that I can utilize the accessibility requirements set by the government.
 
@@ -86,5 +84,5 @@ I think the only area this might be a part of right now would be Technology. So 
 
 
 ## Completed form ✨
-If you'd like to see the actual completed issue once it's complete you can see it here:
+If you'd like to see the completed issue once it's complete you can see it here:
 https://github.com/PHACDataHub/project-intake/issues/17
