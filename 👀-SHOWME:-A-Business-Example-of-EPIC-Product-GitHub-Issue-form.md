@@ -1,7 +1,5 @@
 # This is an example of the GitHub issue form filled out for a business idea
 
-First, it might be a good idea to read over the following HOWTO document: [HOWTO: Fill out the form](https://github.com/PHACDataHub/project-intake/wiki/%F0%9F%93%9D-HOWTO:-Fill-out-the-Issue-form-template-for-an-Epic-Product)
-
 ## Where to start ❓
 ### Picking a milestone
 Let's start thinking about a certain milestone we're brainstorming around. My personal interests are around software development, web applications, cloud, and machine learning / AI so I think I'll take a look at the fictional _**M99 - Create a real-time Dashboard web application that provides AI computed metrics about the health of Canadians by Q4 2024**_ milestone.
