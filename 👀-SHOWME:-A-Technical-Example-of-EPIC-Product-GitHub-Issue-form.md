@@ -1,6 +1,6 @@
 # This is an example of the GitHub issue form filled out for a technical idea
 
-First, it might be a good idea to read over the following HOWTO document: https://github.com/PHACDataHub/project-intake/wiki/%F0%9F%93%9D-HOWTO:-About-filling-out-the-Issue-form-template-for-an-Epic-Product
+First, it might be a good idea to read over the following HOWTO document: https://github.com/PHACDataHub/project-intake/wiki/%F0%9F%93%9D-HOWTO:-Fill-out-the-Issue-form-template-for-an-Epic-Product
 
 ## Where to start ❓
 ### Picking a milestone
