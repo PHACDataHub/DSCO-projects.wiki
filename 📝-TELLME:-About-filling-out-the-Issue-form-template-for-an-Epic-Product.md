@@ -40,7 +40,7 @@ You're done! Get bacon 🥓
 ### Title
 We're looking to get a quick title of the Product/Epic that you're suggesting or think we need to advance or will be an outcome of completing a specific milestone.
 ### Suggester Name
-You're name!
+Your name!
 ### Milestone
 The milestone that you think this Epic/Product will help advance or be an outcome of after completing the milestone. You can see a list of all the milestones along with a little more information and their proposed due dates here: https://github.com/PHACDataHub/private-issue-tracker/milestones
 
