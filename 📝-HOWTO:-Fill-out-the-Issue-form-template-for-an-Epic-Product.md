@@ -24,7 +24,7 @@ I --> J[Smaller tangible task]
 
 ## Q3: How do I create a GitHub issue for an Epic/Product?
 ### Step 1
-Navigate to: https://github.com/PHACDataHub/project-intake/issues
+Navigate to: https://github.com/PHACDataHub/DSCO-projects/issues
 ### Step 2
 ![image](https://user-images.githubusercontent.com/39421227/219094500-23df35e4-4f89-4133-9938-15d67d6bfb91.png)
 ### Step 3
@@ -61,7 +61,7 @@ _This is likely the most important section of the form._ This is your opportunit
 ### Dependencies
 Does this product/epic require something else to be completed first before we can start the work on this? You can provide a GitHub URL link to the issue that this is dependent on. This can also be a milestone as well. 
 
-You'll find a list of the _**current issues**_ here: https://github.com/PHACDataHub/project-intake/issues
+You'll find a list of the _**current issues**_ here: https://github.com/PHACDataHub/DSCO-projects/issues
 
 You'll find a list of the _**milestones**_ here: https://github.com/PHACDataHub/private-issue-tracker/milestones
 
@@ -70,4 +70,4 @@ If you'd like a TECHNICAL example of the Form, check out this page:
 If you'd like a BUSINESS example of the form, check out this page:
 
 ## Q6: What additional information might help?
-If you'd like to see the Labels that we currently have (which follow the Google Cloud Adoption Framework) you can see them all at the following link: https://github.com/PHACDataHub/project-intake/labelsa
+If you'd like to see the Labels that we currently have (which follow the Google Cloud Adoption Framework) you can see them all at the following link: https://github.com/PHACDataHub/DSCO-projects/labels
