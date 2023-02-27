@@ -11,7 +11,7 @@ I think _one of the many_ good outcomes or **products** of this milestone could 
 
 ## Now that we have a general idea, let's fill out the form to tell others about our brilliant idea ❗
 ### How do I find and get general information about the form?
-See the following link: [HOWTO: Fill out the form](https://github.com/PHACDataHub/project-intake/wiki/%F0%9F%93%9D-HOWTO:-Fill-out-the-Issue-form-template-for-an-Epic-Product)
+See the following link: [HOWTO: Fill out the form](https://github.com/PHACDataHub/DSCO-projects/wiki/%F0%9F%93%9D-HOWTO:-Fill-out-the-Issue-form-template-for-an-Epic-Product)
 
 ## Let's fill this out together 👥
 
@@ -83,4 +83,4 @@ I think the only area this might be a part of right now would be People and Trai
 
 ## Completed form ✨
 If you'd like to see the completed issue once it's complete you can see it here:
-> https://github.com/PHACDataHub/project-intake/issues/18
+> https://github.com/PHACDataHub/DSCO-projects/issues/18
